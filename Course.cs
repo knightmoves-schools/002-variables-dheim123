@@ -1,10 +1,16 @@
-﻿namespace knightmoves;
+﻿﻿namespace knightmoves;
 public class Course
 {   
-    // Add your code here
+    public int MaxStudents = 25;
+
+    public int PerfectScore = 100;
     
-    public int CourseLength(){
-        // Add your code here
-        return 0;
+    public int CourseLength() {
+        int courseLength;
+        
+        courseLength = 20;
+        
+        return courseLength;
     }
+    
 }
